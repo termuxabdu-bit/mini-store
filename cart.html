@@ -1,2 +1,111 @@
-<h1>سلة المشتريات - التصميم الجديد</h1>
-<div class='cart'><p>العناصر المضافة: 0</p><button>إتمام الشراء</button></div>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سلة المشتريات - التصميم الجديد | mini-store</title>
+  <link rel="stylesheet" href="store.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="products.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">🛍️</span>
+        <span>المتجر المصغّر</span>
+        <span class="brand-tag">mini-store</span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links">
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="cart.html" class="active">سلة المشتريات</a></li>
+          <li><a href="about.html">عن المتجر</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-pill" aria-label="سلة المشتريات">
+          <span>🛒 السلة</span>
+          <span class="cart-count-badge">0</span>
+        </a>
+        <button id="themeToggle" class="theme-toggle" title="تغيير المظهر">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>سلة المشتريات - التصميم الجديد</h1>
+        <p>راجع المنتجات المختارة وعدّل الكميات بسهولة قبل إتمام عملية الشراء.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cart-layout">
+        <!-- Cart Items Panel -->
+        <div class="cart-panel cart">
+          <div class="cart-panel-header">
+            <p id="cartCountText" class="cart-count-line">العناصر المضافة: 0</p>
+            <button id="clearCartBtn" class="btn btn-danger-ghost" type="button" style="display:none;padding:0.45rem 0.9rem;font-size:0.85rem;">
+              إفراغ السلة
+            </button>
+          </div>
+
+          <div id="cartItemsContainer" class="cart-items-list">
+            <!-- Populated dynamically from localStorage via store.js -->
+          </div>
+        </div>
+
+        <!-- Order Summary Panel -->
+        <aside class="summary-panel">
+          <h2>ملخص الطلب</h2>
+          <div class="summary-row">
+            <span>المجموع الفرعي</span>
+            <strong id="summarySubtotal">$0</strong>
+          </div>
+          <div class="summary-row">
+            <span>التوفير من العروض اليومية</span>
+            <strong id="summaryDiscount" style="color:var(--brand-primary);">$0</strong>
+          </div>
+          <div class="summary-row">
+            <span>رسوم التوصيل</span>
+            <strong style="color:var(--brand-primary);">مجاني</strong>
+          </div>
+          <div class="summary-total">
+            <span>الإجمالي النهائي</span>
+            <span id="summaryTotal">$0</span>
+          </div>
+          <button id="checkoutBtn" class="btn btn-primary checkout-btn" type="button" disabled>
+            إتمام الشراء
+          </button>
+          <a href="products.html" class="btn btn-secondary" style="width:100%;margin-top:0.7rem;">
+            متابعة التسوق
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Order Confirmation Modal -->
+  <div id="checkoutModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-check">✓</div>
+      <h3 id="modalTitle">تم تأكيد طلبك بنجاح!</h3>
+      <p id="modalSummary">شكراً لتسوقك من المتجر الإلكتروني المصغر.</p>
+      <button id="closeModalBtn" class="btn btn-primary" type="button" style="width:100%;">حسناً</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>جميع الحقوق محفوظة - mini-store 2026</p>
+      <div class="footer-links">
+        <a href="products.html">المنتجات</a>
+        <a href="cart.html">سلة المشتريات</a>
+        <a href="about.html">عن المتجر</a>
+        <a href="https://github.com/termuxabdu-bit/mini-store" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script src="store.js"></script>
+</body>
+</html>

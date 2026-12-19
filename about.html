@@ -1,4 +1,108 @@
-<h1>عن المتجر</h1>
-<p>متجر إلكتروني مصغر يقدم أفضل الأجهزة الإلكترونية بأسعار منافسة.</p>
-<footer>جميع الحقوق محفوظة - mini-store 2026</footer>
-<!-- updated from github -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عن المتجر | mini-store</title>
+  <link rel="stylesheet" href="store.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="products.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">🛍️</span>
+        <span>المتجر المصغّر</span>
+        <span class="brand-tag">mini-store</span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links">
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="cart.html">سلة المشتريات</a></li>
+          <li><a href="about.html" class="active">عن المتجر</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-pill" aria-label="سلة المشتريات">
+          <span>🛒 السلة</span>
+          <span class="cart-count-badge">0</span>
+        </a>
+        <button id="themeToggle" class="theme-toggle" title="تغيير المظهر">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>عن المتجر</h1>
+        <p>متجر إلكتروني مصغر يقدم أفضل الأجهزة الإلكترونية بأسعار منافسة.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="story-box">
+          <h2>رؤيتنا ورسالتنا</h2>
+          <p><strong>mini-store</strong> هو متجر إلكتروني مصغر يقدم أفضل الأجهزة الإلكترونية بأسعار منافسة، مع التركيز على تجربة تسوق عربية سلسة وسريعة تجمع بين الجودة العالية والعروض اليومية الحقيقية.</p>
+          <p>تم تطوير هذا المشروع كجزء من تطبيقات مقرر الحوسبة السحابية لإدارة الإصدارات والعمل الجماعي عبر <strong>Git &amp; GitHub</strong>، مع تقسيم العمل عبر فروع مستقلة لكل من المنتجات وسلة المشتريات وصفحة التعريف.</p>
+          <div style="margin-top:1.25rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <a href="products.html" class="btn btn-primary">تصفح المنتجات</a>
+            <a href="https://github.com/termuxabdu-bit/mini-store" target="_blank" rel="noopener" class="btn btn-secondary">عرض المستودع على GitHub</a>
+          </div>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-box">
+            <strong>+500</strong>
+            <span>عميل سعيد</span>
+          </div>
+          <div class="stat-box">
+            <strong>100%</strong>
+            <span>أجهزة أصلية ومضمونة</span>
+          </div>
+          <div class="stat-box">
+            <strong>24/7</strong>
+            <span>دعم فني متواصل</span>
+          </div>
+          <div class="stat-box">
+            <strong>مجاناً</strong>
+            <span>شحن سريع للطلبات</span>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-icon">💎</div>
+            <h3>جودة مضمونة</h3>
+            <p>نختار أجهزتنا بعناية من أفضل الماركات العالمية مع فحص شامل وضمان معتمد.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">🏷️</div>
+            <h3>أسعار منافسة</h3>
+            <p>عروض وتخفيضات يومية حقيقية تمنحك أفضل قيمة مقابل السعر دون أي رسوم خفية.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">🚀</div>
+            <h3>تجربة تسوق ذكية</h3>
+            <p>تصفية فورية للمنتجات، وسلة مشتريات تفاعلية تحفظ اختياراتك تلقائياً على جهازك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>جميع الحقوق محفوظة - mini-store 2026</p>
+      <div class="footer-links">
+        <a href="products.html">المنتجات</a>
+        <a href="cart.html">سلة المشتريات</a>
+        <a href="about.html">عن المتجر</a>
+        <a href="https://github.com/termuxabdu-bit/mini-store" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <!-- updated from github -->
+  <script src="store.js"></script>
+</body>
+</html>

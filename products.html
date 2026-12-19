@@ -1,3 +1,126 @@
-<h1>منتجات المتجر الإلكتروني المصغر</h1>
-<p>عروض وتخفيضات يومية</p>
-<ul><li>1. هاتف ذكي</li><li>2. حاسوب محمول</li><li>3. سماعات لاسلكية</li><li>4. ساعة ذكية</li><li>5. شاحن سريع</li></ul>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منتجات المتجر الإلكتروني المصغر | mini-store</title>
+  <link rel="stylesheet" href="store.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="products.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">🛍️</span>
+        <span>المتجر المصغّر</span>
+        <span class="brand-tag">mini-store</span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links">
+          <li><a href="products.html" class="active">المنتجات</a></li>
+          <li><a href="cart.html">سلة المشتريات</a></li>
+          <li><a href="about.html">عن المتجر</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-pill" aria-label="سلة المشتريات">
+          <span>🛒 السلة</span>
+          <span class="cart-count-badge">0</span>
+        </a>
+        <button id="themeToggle" class="theme-toggle" title="تغيير المظهر">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">🔥 عروض وتخفيضات يومية على أحدث الأجهزة</span>
+          <h1>منتجات المتجر الإلكتروني المصغر</h1>
+          <p>اكتشف تشكيلتنا المختارة من الهواتف الذكية، الحواسيب المحمولة، والإكسسوارات الأصلية بأسعار منافسة وضمان شامل.</p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-light">تصفح المنتجات الآن</a>
+            <a href="cart.html" class="btn btn-outline-light">عرض سلة المشتريات</a>
+          </div>
+        </div>
+
+        <div class="hero-promo-card">
+          <div class="promo-stat">
+            <span class="promo-stat-icon">⚡</span>
+            <div>
+              <strong>عروض وتخفيضات يومية</strong>
+              <span>خصومات تصل حتى 29% على الإكسسوارات</span>
+            </div>
+          </div>
+          <div class="promo-stat">
+            <span class="promo-stat-icon">🛡️</span>
+            <div>
+              <strong>ضمان أصلي لمدة سنة</strong>
+              <span>استبدال فوري وجودة مضمونة 100%</span>
+            </div>
+          </div>
+          <div class="promo-stat">
+            <span class="promo-stat-icon">🚚</span>
+            <div>
+              <strong>شحن سريع وآمن</strong>
+              <span>توصيل مجاني لجميع الطلبات اليوم</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">أفضل الاختيارات التقنية</span>
+            <h2 class="section-title">المنتجات المتوفرة</h2>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" role="group" aria-label="تصفية حسب التصنيف">
+            <button class="filter-btn active" type="button" data-category="الكل">الكل (5)</button>
+            <button class="filter-btn" type="button" data-category="هواتف">هواتف</button>
+            <button class="filter-btn" type="button" data-category="حواسيب">حواسيب</button>
+            <button class="filter-btn" type="button" data-category="إكسسوارات">إكسسوارات</button>
+          </div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input id="productSearch" type="search" placeholder="ابحث عن منتج (هاتف، شاحن...)" />
+          </div>
+        </div>
+
+        <!-- Products Grid rendered dynamically by store.js -->
+        <div id="productsGrid" class="products-grid">
+          <noscript>
+            <ul>
+              <li>1. هاتف ذكي</li>
+              <li>2. حاسوب محمول</li>
+              <li>3. سماعات لاسلكية</li>
+              <li>4. ساعة ذكية</li>
+              <li>5. شاحن سريع</li>
+            </ul>
+          </noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>جميع الحقوق محفوظة - mini-store 2026</p>
+      <div class="footer-links">
+        <a href="products.html">المنتجات</a>
+        <a href="cart.html">سلة المشتريات</a>
+        <a href="about.html">عن المتجر</a>
+        <a href="https://github.com/termuxabdu-bit/mini-store" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script src="store.js"></script>
+</body>
+</html>
